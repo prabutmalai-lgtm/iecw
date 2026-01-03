@@ -1,0 +1,8 @@
+{
+  "name": "IDHAYA ENGINEERING COLLEGE FOR WOMEN",
+  "description": "An interactive guide and generator that teaches you how to build professional websites using Google AI Studio and the Gemini API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
